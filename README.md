@@ -1,10 +1,6 @@
 # [Gabriel's Personal Blog](http://g4brielvs.github.io)
 
-[![Build Status](https://travis-ci.org/g4brielvs/g4brielvs.github.io.svg?branch=master)](https://travis-ci.org/g4brielvs/g4brielvs.github.io)
-
-# About me 
-
-I'm a mathematician who's passionate about learning and creating a positive impact on people's lives one algorithm at a time. That's why I enjoy facing challenging problems and putting them in a way that's easy for everyone to understand. If you notice any typos or would like to suggest any changes, please let me know via pull request.
+I'm an applied mathematician who's passionate about learning and creating a positive impact on people's lives one algorithm at a time. That's why I enjoy facing challenging problems and putting them in a way that's easy for everyone to understand. If you notice any typos or would like to suggest any changes, please let me know via pull request.
 
 # License
 
